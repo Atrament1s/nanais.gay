@@ -17,3 +17,31 @@ nav {
   background-color: #845353;
   overflow: auto;
 }
+
+navbar {
+  width: 100%;
+  background-color: #845353;
+  overflow: auto;
+}
+
+container {
+  width: 62.5%;
+  margin: 0 auto;
+}
+    
+navbar {
+  background-color: #845353;
+  overflow: auto;
+  height: 52px;
+  padding-top: 15px;
+  padding-bottom: 15px;
+}
+    
+navbar a {
+  float: right;
+  padding: 12px;
+  color: white;
+  text-decoration: none;
+  font-size: 17px;
+  width: 21%;
+}

@@ -41,3 +41,19 @@
   font-display: swap;
   src: url(assets/fonts/CutiveMono-Regular.ttf);
 }
+/* Latin */
+@font-face {
+  font-family: 'Lavishly Yours', cursive;
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(assets/fonts/LavishlyYours-Regular.ttf);
+}
+/* Latin-ext */
+@font-face {
+  font-family: 'Lavishly Yours', cursive;
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(assets/fonts/LavishlyYours-Regular.ttf);
+}
