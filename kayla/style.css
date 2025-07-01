@@ -12,3 +12,8 @@ h1 {
 p {
   color: var(--main2);
 }
+
+nav {
+  background-color: #845353;
+  overflow: auto;
+}
