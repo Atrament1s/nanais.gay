@@ -34,13 +34,13 @@ p {
   height: 52px;
   padding-top: 15px;
   padding-bottom: 15px;
+  display: flex;
+  justify-content: space-around;
 }
-    
+
 .navbar a {
-  float: right;
-  padding: 12px;
   color: white;
+  align-content: center;
   text-decoration: none;
-  font-size: 17px;
-  width: 21%;
+  font-size: 22px;
 }
