@@ -1,0 +1,16 @@
+@import url("gruvbox.css");
+
+:root {
+  --background: var(--bg0);
+  --outer: var(--bg1);
+  --middle: var(--bg2);
+  --inner: var(--bg3);
+  --red: var(--red2);
+  --green: var(--green2);
+  --yellow: var(--yellow2);
+  --blue: var(--blue2);
+  --purple: var(--purple2);
+  --aqua: var(--aqua2);
+  --orange: var(--orange2);
+  --text: var(--fg);
+}
