@@ -1,0 +1,10 @@
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+.menuBar {
+  /* display: block; */
+  background-color: #ff00ff;
+  height: 75px;
+}
