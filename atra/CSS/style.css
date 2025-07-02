@@ -14,24 +14,34 @@ body {
   flex-direction: column;
 }
 
-.siteContainer {
-  margin-left: 5%;
-  margin-right: 5%;
-  margin-bottom: 1%;
-  padding: 0.5%;
-  background-color: var(--outer);
-  flex-grow: 1;
+a {
+  color: var(--purple);
 }
 
 .navBar {
   margin-left: 5%;
   margin-right: 5%;
   margin-bottom: 1%;
-  /* margin-top: 1%; */
+  margin-top: 1%;
   height: 75px;
   background-color: var(--outer);
+  display: flex;
+  justify-content: space-around;
 }
 
-a {
-  color: var(--orange);
+.navBar a {
+  align-content: center;
+  text-decoration: none;
+  font-size: 20px;
+}
+
+.siteContainer {
+  margin-left: 5%;
+  margin-right: 5%;
+  margin-bottom: 1%;
+  padding-top: 0.5%;
+  padding-left: 1%;
+  padding-right: 1%;
+  background-color: var(--outer);
+  flex-grow: 1;
 }
