@@ -21,6 +21,7 @@ p {
 .container {
   width: 62.5%;
   margin: 0 auto;
+  background-color:#fffbf8;
 }
 
 .container p {
@@ -43,4 +44,9 @@ p {
   align-content: center;
   text-decoration: none;
   font-size: 22px;
+  text-shadow: 0 0 8px rgb(255, 207, 197, 0.5), 0 0 8px rgb(255, 207, 197, 0.5), 0 0 8px rgb(255, 207, 197, 0.5);
+}
+
+span.specialtext {
+  font-size: 14.5px;
 }
