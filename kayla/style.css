@@ -7,6 +7,7 @@ body {
 
 h1 {
   color: #915252;
+  padding: 15 px;
 }
 
 p {
@@ -14,6 +15,7 @@ p {
   line-height: 1.75;
   font-family: 'Square Peg';
   font-size: 22.5px;
+  padding: 15 px;
 }
 
 /* nav { */
@@ -25,10 +27,12 @@ p {
   width: 62.5%;
   margin: 0 auto;
   background-color:#fffbf8;
+  padding: 15 px;
 }
 
 .container p {
   font-family: 'Square Peg';
+  padding: 15 px;
 }
     
 .navbar {
