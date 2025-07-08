@@ -3,6 +3,8 @@
 body {
   background-color: var(--background);
   font-family: "Dancing Script", cursive;
+  background-image: url(assets/bg0.png);
+  background-size: 100% 100%;
 }
 
 h1 {
@@ -28,6 +30,7 @@ p {
   margin: 0 auto;
   background-color:#fff5f495;
   padding: 15 px;
+  border: 2px solid #f5cfcac4;
 }
 
 .container p {
