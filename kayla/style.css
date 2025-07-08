@@ -14,7 +14,7 @@ p {
   color: #c27575;
   line-height: 1.75;
   font-family: 'Square Peg';
-  font-size: 22.5px;
+  font-size: 22.578125px;
   padding: 15 px;
 }
 
@@ -26,7 +26,7 @@ p {
 .container {
   width: 62.5%;
   margin: 0 auto;
-  background-color:#fffbf8;
+  background-color:#fff5f495;
   padding: 15 px;
 }
 
