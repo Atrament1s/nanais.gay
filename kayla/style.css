@@ -6,11 +6,14 @@ body {
 }
 
 h1 {
-  color: var(--main1);
+  color: #915252;
 }
 
 p {
-  color: var(--main2);
+  color: #c27575;
+  line-height: 1.75;
+  font-family: 'Square Peg';
+  font-size: 22.5px;
 }
 
 /* nav { */
@@ -25,11 +28,11 @@ p {
 }
 
 .container p {
-  font-family: 'Cutive Mono', monospace;
+  font-family: 'Square Peg';
 }
     
 .navbar {
-  background-color: var(--navBackground);
+  background-color: #9e5e59;
   overflow: auto;
   width: 100%;
   height: 52px;
