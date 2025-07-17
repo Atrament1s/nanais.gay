@@ -1,0 +1,63 @@
+@import url("colors.css");
+
+body {
+  background-color: var(--background);
+  font-family: "Dancing Script", cursive;
+  background-image: url(assets/bg0.png);
+  background-size: 100% 100%;
+}
+
+h1 {
+  color: #915252;
+  padding: 15 px;
+}
+
+p {
+  color: #c27575;
+  line-height: 1.75;
+  font-family: 'Square Peg';
+  font-size: 22.578125px;
+  padding: 15 px;
+}
+
+/* nav { */
+/*   background-color: #845353; */
+/*   overflow: auto; */
+/* } */
+
+.container {
+  width: 62.5%;
+  margin: 0 auto;
+  background-color:#fff5f4ce;
+  padding: 15 px;
+  border: 2px solid #f5cfcac4;
+}
+
+.container p {
+  font-family: 'Square Peg';
+  padding: 15 px;
+}
+    
+.navbar {
+  background-color: #ffdbd8;
+  background-image: url(assets/effects/navbareffect.png);
+  overflow: auto;
+  width: 100%;
+  height: 52px;
+  padding-top: 15px;
+  padding-bottom: 15px;
+  display: flex;
+  justify-content: space-around;
+}
+
+.navbar a {
+  color: white;
+  align-content: center;
+  text-decoration: none;
+  font-size: 22px;
+  text-shadow: 0 0 2px rgba(255, 241, 238, 0.5), 0 0 2px rgb(255, 241, 238, 0.5), 0 0 2px rgb(255, 241, 238, 0.5);
+}
+
+span.specialtext {
+  font-size: 14.5px;
+}
