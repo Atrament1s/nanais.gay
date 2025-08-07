@@ -61,3 +61,7 @@ p {
 span.specialtext {
   font-size: 14.5px;
 }
+
+span.utauexample {
+  object-fit: contain;
+}
