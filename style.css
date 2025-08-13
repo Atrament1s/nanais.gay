@@ -1,10 +1,51 @@
+@import url(colors.css);
+
 html, body {
   margin: 0;
   padding: 0;
 }
 
-.menuBar {
-  /* display: block; */
-  background-color: #ff00ff;
+body {
+  background-color: var(--bg);
+  color: var(--nanacolor);
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+}
+
+.navBar {
+  margin-left: 15%;
+  margin-right: 15%;
+  margin-bottom: 1.5%;
+  margin-top: 1.5%;
   height: 75px;
+  background-color: var(--pink3);
+  display: flex;
+  justify-content: space-around;
+  border: 2px solid var(--nanacolor);
+  border-radius: 25px;
+}
+
+.navBar a {
+  align-content: center;
+  text-decoration: none;
+  font-size: 20px;
+}
+
+a {
+  color: var(--nanacolor);
+}
+
+.siteContainer {
+  margin-left: 15%;
+  margin-right: 15%;
+  margin-bottom: 1.5%;
+  padding-top: 0.5%;
+  padding-left: 1%;
+  padding-right: 1%;
+  background-color: var(--pink3);
+  flex-grow: 1;
+  border: 2px solid var(--nanacolor);
+  border-radius: 25px;
 }
